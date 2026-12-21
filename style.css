@@ -1,0 +1,535 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* 1. HEADER AND NAVIGATION */
+header {
+    background-color: #111111;
+    padding: 18px 7%;
+    border-bottom: 1px solid #b89545;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #d4af62;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af62;
+}
+
+
+/* 2. HERO SECTION */
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.75)),
+        url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-heading {
+    color: #d4af62;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d4af62;
+}
+
+.hero-content p {
+    color: #dddddd;
+    margin-bottom: 28px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d4af62;
+    color: #111111;
+    padding: 13px 25px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+}
+
+
+/* COMMON SECTION SETTINGS */
+.section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:not(.small-heading) {
+    color: #bbbbbb;
+}
+
+
+/* 3. ABOUT SECTION */
+.about {
+    background-color: #151515;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #cccccc;
+}
+
+.about-details {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.about-details div {
+    flex: 1;
+    max-width: 400px;
+    padding: 25px;
+    border: 1px solid #555555;
+    text-align: center;
+}
+
+.about-details h3 {
+    color: #d4af62;
+    margin-bottom: 10px;
+}
+
+
+/* 4. CAR PRODUCTS / SERVICES */
+.cars-section {
+    background-color: #0b0b0b;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.car-card {
+    background-color: #191919;
+    border: 1px solid #333333;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-6px);
+    border-color: #d4af62;
+}
+
+.car-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 20px;
+}
+
+.car-info h3 {
+    color: #d4af62;
+    margin-bottom: 10px;
+}
+
+.car-info p {
+    color: #cccccc;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.car-info .price {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.card-btn {
+    display: inline-block;
+    color: #d4af62;
+    border: 1px solid #d4af62;
+    padding: 9px 15px;
+    margin-top: 5px;
+    transition: background-color 0.3s;
+}
+
+.card-btn:hover {
+    background-color: #d4af62;
+    color: #111111;
+}
+
+
+/* 5. GALLERY SECTION */
+.gallery-section {
+    background-color: #151515;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 2px solid #333333;
+    transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+
+/* 6. HOW IT WORKS */
+.how-section {
+    background-color: #0b0b0b;
+}
+
+.steps-grid {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.step-card {
+    flex: 1;
+    padding: 30px 22px;
+    text-align: center;
+    background-color: #191919;
+    border: 1px solid #444444;
+}
+
+.step-card span {
+    color: #d4af62;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.step-card h3 {
+    margin: 12px 0;
+}
+
+.step-card p {
+    color: #cccccc;
+}
+
+
+/* 7. PRICING TABLE */
+.pricing-section {
+    background-color: #151515;
+}
+
+.table-container {
+    max-width: 850px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #202020;
+}
+
+th,
+td {
+    border: 1px solid #555555;
+    padding: 16px;
+    text-align: left;
+}
+
+th {
+    background-color: #d4af62;
+    color: #111111;
+}
+
+td {
+    color: #eeeeee;
+}
+
+
+/* 8. CONTACT SECTION */
+.contact-section {
+    background-color: #0b0b0b;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.contact-details,
+#contactForm {
+    flex: 1;
+    max-width: 500px;
+}
+
+.contact-details h3 {
+    color: #d4af62;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-details p {
+    color: #cccccc;
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    color: #d4af62;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+}
+
+#contactForm label {
+    margin: 10px 0 6px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 13px;
+    background-color: #202020;
+    color: #ffffff;
+    border: 1px solid #666666;
+    font-family: Arial, sans-serif;
+}
+
+#contactForm textarea {
+    resize: vertical;
+}
+
+#contactForm button {
+    margin-top: 18px;
+}
+
+#formMessage {
+    color: #d4af62;
+    margin-top: 15px;
+}
+
+
+/* 9. FOOTER */
+footer {
+    text-align: center;
+    background-color: #151515;
+    border-top: 1px solid #d4af62;
+    padding: 30px 15px;
+}
+
+footer h2 {
+    color: #d4af62;
+    letter-spacing: 2px;
+}
+
+footer p {
+    color: #cccccc;
+    margin-top: 8px;
+}
+
+
+/* RESPONSIVE DESIGN - MOBILE VIEW */
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .car-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-details,
+    .steps-grid,
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .about-details div,
+    .step-card,
+    .contact-details,
+    #contactForm {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+
+/* SMALL MOBILE VIEW */
+@media (max-width: 480px) {
+
+    .car-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+/* JISSUSBRAND LOGO */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 55px;
+    height: 55px;
+    border: 2px solid #d4af62;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #d4af62;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo-name {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo-name span {
+    color: #d4af62;
+}
+
+.logo-name small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #cccccc;
+}
